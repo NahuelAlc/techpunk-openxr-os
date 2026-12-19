@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "simulacion": true,
+  "modulos": [
+    {"id": "ojo-i", "tipo": "pantalla", "ancho_px": 1600, "alto_px": 1600, "hz": 90},
+    {"id": "ojo-d", "tipo": "pantalla", "ancho_px": 1600, "alto_px": 1600, "hz": 90},
+    {"id": "cam-0", "tipo": "camara", "ancho_px": 1920, "alto_px": 1080, "hz": 30},
+    {"id": "imu-0", "tipo": "imu", "hz": 200}
+  ]
+}
